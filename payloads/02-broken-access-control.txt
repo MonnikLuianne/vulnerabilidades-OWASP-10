@@ -3,3 +3,7 @@ Lab 3 - Unprotected admin functionality
 Caminho do painel admin exposto no robots.txt:
 /administrator-panel
 
+Lab 4 - User role controlled by request parameter
+--------------------------------------------------
+Cookie manipulado para obter privilégio de administrador:
+Admin=false  ->  Admin=true
