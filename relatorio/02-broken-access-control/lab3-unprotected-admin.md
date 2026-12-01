@@ -25,7 +25,7 @@ deveria ficar oculto.
 ## Passo a passo do ataque
 
 1. Acessei o lab pela conta do PortSwigger, abrindo a aplicação vulnerável.
-   (ver `evidencias/02-broken-access-control/` — tela inicial)
+   (Figura 1)
 2. Adicionei `/robots.txt` ao final da URL do lab e acessei o arquivo.
 3. O `robots.txt` revelou um caminho proibido para indexação, que correspondia
-   ao painel administrativo:
+   ao painel administrativo (Figura 2):
