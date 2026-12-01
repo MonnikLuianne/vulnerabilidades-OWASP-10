@@ -93,7 +93,7 @@ Todo arquivo de lab segue o mesmo padrão de seções:
 ## Entregáveis
 
 - Relatório com os 6 testes (este repositório / PDF final).
-- 3 vídeos com áudio explicando os experimentos (`videos/LINKS.md`).
+- 3 vídeos com áudio explicando os experimentos (`videos/LINKS.md`) e também disponíveis no Google Drive(https://drive.google.com/drive/folders/1IgGXpnRhUtir13eDj7_NNYb_xa3f1PL6?usp=sharing)
 
 ## Checklist de entrega
 
