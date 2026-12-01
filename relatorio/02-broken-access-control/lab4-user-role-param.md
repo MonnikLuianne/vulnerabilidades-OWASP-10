@@ -25,17 +25,20 @@ cookie — então basta reenviá-las com o valor alterado.
 ## Passo a passo do ataque
 
 1. Acessei o lab e fiz login como usuário comum com as credenciais `wiener` /
-   `peter`.
+   `peter`. A conta é exibida como usuário comum e o lab consta como "Not solved"
+   (Figura 1).
 2. Tentei acessar o painel administrativo pela URL `/admin`. O acesso foi
    negado, com a mensagem "Admin interface only available if logged in as an
-   administrator" (Figura 1).
+   administrator" (Figura 2).
 3. Abri o navegador interno do Burp Suite (Proxy > Open Browser) e refiz o login
    como `wiener` para que o tráfego passasse pelo proxy.
 4. Com a interceptação ligada (Proxy > Intercept is on), recarreguei a página
    `/admin`. A requisição ficou retida no Burp, revelando no cabeçalho um cookie
-   que controlava o papel do usuário: `Admin=false`.
-5. Alterei o valor do cookie de `Admin=false` para `Admin=true` e encaminhei a
-   requisição (Forward). Com isso, o painel administrativo foi exibido (Figura 2).
+   que controlava o papel do usuário: `Admin=false` (Figura 3).
+5. Alterei o valor do cookie de `Admin=false` para `Admin=true` diretamente na
+   requisição interceptada (Figura 4) e a encaminhei (Forward). Com isso, o
+   painel administrativo foi exibido, mostrando a lista de usuários com a opção
+   de exclusão (Figura 5).
 6. Como a exclusão de um usuário gera uma nova requisição — que também é validada
    pelo mesmo cookie —, liguei novamente a interceptação, cliquei em **Delete**
    no usuário `carlos` e, na requisição retida, troquei outra vez `Admin=false`
@@ -46,7 +49,7 @@ cookie — então basta reenviá-las com o valor alterado.
 Com o cookie alterado para `Admin=true`, a aplicação tratou o usuário comum como
 administrador, permitindo excluir o usuário `carlos`. O laboratório foi marcado
 como "Solved", exibindo a mensagem "Congratulations, you solved the lab!"
-(Figura 3). O teste demonstrou que um usuário sem privilégios conseguiu executar
+(Figura 6). O teste demonstrou que um usuário sem privilégios conseguiu executar
 uma ação administrativa apenas manipulando um valor enviado pelo cliente.
 
 ## Mitigação específica do cenário
