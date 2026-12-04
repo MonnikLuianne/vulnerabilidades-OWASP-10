@@ -9,7 +9,7 @@
 
 | # | Nome | Matrícula |
 |---|------|-----------|
-| 1 | [Nome do integrante 1] | [matrícula] |
+| 1 | Luidge de Sousa Carvalho | 20249021282 |
 | 2 | Monnik Luianne Oliveira Nascimento Veloso Barbosa | [matrícula] |
 | 3 | [Nome do integrante 3] | [matrícula] |
 

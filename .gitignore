@@ -1,0 +1,5 @@
+# Videos ficam no Google Drive (ver videos/LINKS.md), nao no repositorio
+*.mp4
+
+# Pasta de trabalho dos prints (os finais ficam em evidencias/)
+Prints/
