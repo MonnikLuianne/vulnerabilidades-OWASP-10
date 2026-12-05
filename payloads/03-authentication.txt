@@ -1,1 +1,34 @@
+Lab 5 - Username enumeration via different responses
+-----------------------------------------------------
+Requisicao atacada: POST /login
+Corpo: username=§...§&password=...  (posicao do Intruder no campo username)
+Tipo de ataque no Burp Intruder: Sniper.
 
+Listas de payload (internas do PortSwigger):
+- Fase 1 (usuario): lista "Candidate usernames"  -> posicao no campo username
+- Fase 2 (senha):   lista "Candidate passwords"  -> posicao no campo password, com username=asia fixo
+
+Sinais usados para identificar o acerto:
+- Usuario valido: resposta com Length diferente das demais (3375 em vez de 3373)
+  -> para o usuario valido a aplicacao responde "Incorrect password" no lugar de "Invalid username".
+- Senha valida:   resposta com Status code 302 (redirecionamento) em vez de 200.
+
+Credenciais obtidas:
+usuario:  asia
+senha:    jessica
+
+Obs.: no Burp Community foi necessario desabilitar o HTTP/2
+(Settings > Network > HTTP) para evitar timeout no Intruder.
+
+
+Lab 6 - 2FA simple bypass
+--------------------------
+Nao usa payload/lista: o ataque e feito pela barra de enderecos do navegador.
+
+Credenciais da vitima (fornecidas pelo lab):
+usuario:  carlos
+senha:    montoya
+
+Passo central do bypass (trocar a URL apos passar pela senha):
+de:    /login2        (tela que pede o codigo de 4 digitos do 2FA)
+para:  /my-account    (pagina protegida da conta -> acesso concedido sem o codigo)
