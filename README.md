@@ -10,7 +10,7 @@
 | # | Nome | Matrícula |
 |---|------|-----------|
 | 1 | Luidge de Sousa Carvalho | 20249021282 |
-| 2 | Monnik Luianne Oliveira Nascimento Veloso Barbosa | [matrícula] |
+| 2 | Monnik Luianne Oliveira Nascimento Veloso Barbosa | 20249012167 |
 | 3 | Franciélio Evangelista dos Santos Castro | 20249050551 |
 
 ## Objetivo
