@@ -9,3 +9,5 @@
 - PORTSWIGGER. **Burp Suite Community Edition**. PortSwigger Ltd.
   Disponível em: https://portswigger.net/burp. Acesso em: dez. 2026.
 
+- CASA DO CÓDIGO. **Segurança em Aplicações Web**. São Paulo: Casa do Código.
+
